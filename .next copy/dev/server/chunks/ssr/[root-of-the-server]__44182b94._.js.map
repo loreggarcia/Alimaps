@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///home/lorena/Downloads/next-js-documentation-website/app/page.tsx"],"sourcesContent":["export default function Home() {\n  return (\n    <main style={{ padding: 24 }}>\n      <h1 style={{ fontSize: 28, fontWeight: 700 }}>Documentação</h1>\n      <p style={{ marginTop: 12 }}>\n        Acesse as páginas de docs em <a href=\"../docs/docs\">/docs</a>.\n      </p>\n    </main>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,qSAAC;QAAK,OAAO;YAAE,SAAS;QAAG;;0BACzB,qSAAC;gBAAG,OAAO;oBAAE,UAAU;oBAAI,YAAY;gBAAI;0BAAG;;;;;;0BAC9C,qSAAC;gBAAE,OAAO;oBAAE,WAAW;gBAAG;;oBAAG;kCACE,qSAAC;wBAAE,MAAK;kCAAe;;;;;;oBAAS;;;;;;;;;;;;;AAIrE"}}]
+}
